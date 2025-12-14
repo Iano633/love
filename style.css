@@ -1,0 +1,23 @@
+/* style.css */
+
+body {
+    font-family: 'Times New Roman', serif;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    text-align: center;
+    
+    /* --- NEW CODE TO ADD THE BACKGROUND IMAGE --- */
+    background-image: url('romantic_background.jpg'); /* Use the name of your file here! */
+    background-size: cover; /* This makes the image cover the entire screen */
+    background-repeat: no-repeat; /* Prevents the image from tiling */
+    background-position: center center; /* Centers the image */
+    background-attachment: fixed; /* Keeps the background still when scrolling (optional) */
+    /* --- END NEW CODE --- */
+
+    /* We remove the background-color now, as the image will cover it */
+}
+
+/* ... (the rest of your CSS file remains the same) ... */
